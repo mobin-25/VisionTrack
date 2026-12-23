@@ -1,0 +1,8 @@
+services:
+  visiontrack:
+    build: .
+    container_name: visiontrack
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: python backend/app/detection/detect_image.py
